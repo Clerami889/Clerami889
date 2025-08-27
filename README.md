@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**Clerami889/Clerami889** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Marcell a college student who loves diving into **mobile development** and **game development**. I'm currently working on some cool projects and will be uploading them to GitHub soon—stay tuned!
 
-Here are some ideas to get you started:
+## 🎮 Coding Interests
+- Mobile app development (Android/iOS)
+- Game development (Unity, Godot, etc.)
+- Exploring new technologies and making creative apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧶 Hobbies
+- Crochet: I love making creative works with yarn!
+- Playing video games: Always up for trying new games and genres.
+
+## 🚀 What’s Next?
+I’m excited to share my projects and connect with other developers. If you share similar interests or just want to chat, feel free to reach out!
+
+---
+
+> “Keep learning, keep creating, and have fun!”
