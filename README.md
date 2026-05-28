@@ -3,7 +3,7 @@
 I'm Marcell a college student who loves diving into **mobile development** and **game development**. I'm currently working on some cool projects and will be uploading them to GitHub soon—stay tuned!
 
 ## 🎮 Coding Interests
-- Mobile app development (Android/iOS)
+- Mobile app development (Flutter/Jetpack Compose)
 - Game development (Unity, Godot, etc.)
 - Exploring new technologies and making creative apps
 
